@@ -1,8 +1,8 @@
 # tech1k.com
 
-My personal website, <https://tech1k.com>. A single page with a short bio, my contact info and PGP key, and links to my other projects.
+My personal website, <https://tech1k.com>. A single page with a short bio, my contact info and PGP key, ways to support my work, and links to my other projects.
 
-It's plain HTML and CSS, hosted on Cloudflare Pages. No JavaScript, no build step. The Inter font is a self-hosted subset and the icons are inline Font Awesome Free.
+It's plain HTML and CSS, hosted on Cloudflare Pages, no build step. The only JavaScript is a small vanilla script powering the copy-to-clipboard buttons on the support addresses. The Inter font is a self-hosted subset and the icons are inline Font Awesome Free.
 
 ## License
 

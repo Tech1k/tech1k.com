@@ -89,6 +89,7 @@ code {
 #main > *:nth-child(5) { animation-delay: 0.45s; }
 #main > *:nth-child(6) { animation-delay: 0.55s; }
 #main > *:nth-child(7) { animation-delay: 0.65s; }
+#main > *:nth-child(8) { animation-delay: 0.75s; }
 
 @keyframes rise {
     from {
@@ -173,6 +174,47 @@ code {
     color: var(--text-dim);
 }
 
+.support-note {
+    margin: 0 0 14px;
+    font-size: 0.85rem;
+    color: var(--text-dim);
+}
+
+.copyable {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.copyable code {
+    min-width: 0;
+}
+
+.copy-btn {
+    flex-shrink: 0;
+    font: inherit;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-dim);
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 2px 9px;
+    cursor: pointer;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.copy-btn:hover {
+    color: var(--link-hover);
+    border-color: var(--link);
+}
+
+.copy-btn.copied {
+    color: var(--link);
+    border-color: var(--link);
+}
+
 /* Contact panel */
 .panel {
     background: var(--bg-soft);
@@ -184,6 +226,10 @@ code {
 
 .field + .field {
     margin-top: 14px;
+}
+
+.section-title + .panel {
+    margin-top: 10px;
 }
 
 .field-label {
@@ -203,6 +249,10 @@ code {
     margin: 0 0 6px;
     padding-bottom: 10px;
     border-bottom: 1px solid var(--border);
+}
+
+.sites {
+    margin-bottom: 28px;
 }
 
 .site-group {
@@ -427,6 +477,9 @@ code {
         text-shadow: none;
     }
     .neon-ring::before {
+        display: none;
+    }
+    .copy-btn {
         display: none;
     }
     .panel {
